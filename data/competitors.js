@@ -16,6 +16,7 @@ window.BCR=window.BCR||{};window.BCR.comp={
    "targets": "HoReCa-weighted: cafés, hotels, education (TUCO), healthcare, workplace, contract catering, convenience and forecourt coffee-to-go.",
    "keyCustomers": "M&S, Tesco Ireland, National Trust for Scotland, Dobbies, Esquires, Hand Picked Hotels",
    "currentFocus": [
+    "Absent from the Caffè Culture exhibitor and sponsor lists as the show opens (29–30 Sep); Fairtrade Fortnight panel now carries undisclosed promotions on selected Fairtrade products via account managers (29 Sep)",
     "No longer listed on Caffè Culture's sponsors page, having been recorded as a sponsor on 10 September — exhibitor status or a page change is possible and unconfirmed (25 Sep)",
     "Running a capped acquisition offer into convenience retail: Nisa x Smokin' Bean, first month free, first 50 eligible GB retailers, 1 September to 30 November, claimed by QR code on a printed flyer rather than online (21 Sep)",
     "A fourth, self-branded Matthew Algie range is now in the navigation — Tierra Verde, Crema and Tiki, the last triple certified Fairtrade, Organic and Rainforest Alliance — sitting alongside Peak & Wild, Piacetto and Smokin' Bean (21 Sep)",
@@ -103,6 +104,7 @@ window.BCR=window.BCR||{};window.BCR.comp={
    "targets": "Very broad: offices, automotive, care homes, healthcare, education, hotels, garden centres, golf, aviation, commercial landlords.",
    "keyCustomers": "VW, Audi, Virgin, Holiday Inn, Butlin's, 22 Bishopsgate",
    "currentFocus": [
+    "Tracking tags on the bean-to-cup page point to a paid Google campaign on non-brand 'office bean to cup' searches — indirect evidence, not an observed ad (29 Sep)",
     "Dark again six days after the 15 September homepage refresh — the Moor Park Schaerer Soul 12 hero is unchanged, the news index has nothing newer than 28 July, and there is still no offer anywhere on the site. Trustpilot proof tiles are doing the persuading, now claiming over 2,000 reviews and a 4.8 rating (21 Sep)",
     "The own-brand ladder is five tiers deep — K1, K2, Q1, Q2 and a Q3 at £33.00 a week — and the published rate ladder now runs from £4.00 (K-Fee Lattensia) to £101.50 (Franke SB1200), priced by weekly rate rather than by specification (21 Sep)",
     "Pricing posture is still split: both K2 variants and the Jura WE8 show 'Contact Us' while forty-plus other machines publish a from-price. High-intent enquiries are being gated while the long tail is not (21 Sep)",
@@ -276,6 +278,7 @@ window.BCR=window.BCR||{};window.BCR.comp={
    "targets": "Supermarket private label, national chains, hotels, contract and university catering (TUCO).",
    "keyCustomers": "Reported historically: Tesco, Waitrose private label; chain accounts (verify currency)",
    "currentFocus": [
+    "The Sanremo Zoe and D8 listings have gone from the UCC Direct machine collection four days after appearing, and neither UCC nor Sanremo is exhibiting at Caffè Culture — the partnership's retail route is not yet functioning (29 Sep)",
     "Sanremo has reached UCC's own trade shop: Zoe Compact Tall, Zoe Tall, D8 UCC Spec and D8 Pro listed around 22–23 September with purchase-or-lease callback forms, all sold out and all at a £2,999.99 that looks copied from the Dr Coffee M12 Plus. The February partnership is now a visible route to market in Bridge's equipment territory (25 Sep)",
     "The supply problem has moved rather than cleared: the Ueshima restock is holding, but Grand Café Fair Trade Beans (£83.69), Lyons No.4 R&G (£17.96) and the Bunn airpot (£56.00) are now out of stock, and the Grand Café temporary packaging notice still has no end date (21 Sep)",
     "Matcha is now a priced proposition, not just a banner — Ueshima Matcha Syrup 1L at £27.50, sold on 60-plus servings and 'under 50p per serving', leading the shop homepage carousel (21 Sep)",
@@ -552,6 +555,7 @@ window.BCR=window.BCR||{};window.BCR.comp={
    "targets": "Hospitality and cafés from independents to multi-site groups; strong South West base with national reach; consumers via Shopify.",
    "keyCustomers": "Bristol multi-site hospitality groups; Bristol Flyers sponsorship",
    "currentFocus": [
+    "Sundown half-caff blend launched at £13.00/250g as the £18.00 Los Nogales Low Caf sells out — low-caffeine moves to a cheaper house line (29 Sep)",
     "The most commercially active roaster in the set by a distance — two releases in five days. Blend Friends Episode 11, a co-roast with Bristol neighbour Oddkin, lands at £15.00/250g, Clifton's most expensive 250g bag, five days after the £21 25th Anniversary Colombia (21 Sep)",
     "The top tier is being rotated rather than grown: Sidra has left the Unparalleled Series, which now holds four lots, while the £11–£14 standard rail — where wholesale conversations actually sit — has not moved in three months (21 Sep)",
     "Credentials are being pushed to the homepage: B Corp since 2023, plus a claim to run the UK's only SCA Premier Training Campus outside London, alongside a Home Barista Course. Worth verifying rather than repeating (21 Sep)",

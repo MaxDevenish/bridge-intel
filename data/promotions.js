@@ -1,5 +1,5 @@
 window.BCR=window.BCR||{};window.BCR.promo={
- "lastUpdated": "2026-09-25",
+ "lastUpdated": "2026-09-29",
  "note": "What each competitor has in the shop window right now: the machines, coffees and offers front-and-centre on their websites and socials. Instagram and LinkedIn gate most post content, so social entries are limited to what surfaces publicly — the daily refresh records whatever is visible.",
  "items": [
   {
@@ -2706,7 +2706,8 @@ window.BCR=window.BCR||{};window.BCR.promo={
    "image": "https://www.ucc-coffee-direct.co.uk/cdn/shop/files/ZOE-compact-black-e1765554432637.png?v=1790066121",
    "source": "https://www.ucc-coffee-direct.co.uk/collections/coffee-machines/products/zoe-compact-tall-coffee-machine",
    "spotted": "2026-09-25",
-   "counter": "Same machine, installed and serviced now: directly employed engineers, £185 published callout, service contracts £500–£2,000 a year, SCA training and BRITA water."
+   "counter": "Same machine, installed and serviced now: directly employed engineers, £185 published callout, service contracts £500–£2,000 a year, SCA training and BRITA water.",
+   "ended": "2026-09-29"
   },
   {
    "competitorId": "ucc",
@@ -2717,7 +2718,8 @@ window.BCR=window.BCR||{};window.BCR.promo={
    "image": "https://www.ucc-coffee-direct.co.uk/cdn/shop/files/D8-Pro-3gr-STD-Total-White-LED-Angle-2-e1737752691949-lg_e8107c7f-b853-4880-b42f-79dc951f2055.png?v=1790168282",
    "source": "https://www.ucc-coffee-direct.co.uk/collections/coffee-machines/products/d8-ucc-spec-coffee-machine",
    "spotted": "2026-09-25",
-   "counter": "Lead on availability and the service stack around the machine, not the badge — PSSR, UK-wide engineers and published contract pricing."
+   "counter": "Lead on availability and the service stack around the machine, not the badge — PSSR, UK-wide engineers and published contract pricing.",
+   "ended": "2026-09-29"
   },
   {
    "competitorId": "selecta",
@@ -2747,6 +2749,46 @@ window.BCR=window.BCR||{};window.BCR.promo={
    "price": "£13.75 / 250g",
    "source": "https://www.origincoffee.co.uk/products/butembo-natural",
    "spotted": "2026-09-25"
+  },
+  {
+   "competitorId": "clifton",
+   "type": "coffee",
+   "name": "Sundown (half-caff house blend, Nicaragua)",
+   "detail": "EA sugarcane decaf from Finca San Luis and Finca Santa Martha blended with a caffeinated Cafetos de Segovia lot; pitched for afternoons and espresso martinis. Sits in House Coffees.",
+   "price": "£13.00 / 250g (also 1kg)",
+   "image": "https://cliftoncoffee.co.uk/cdn/shop/files/Sundown_Black_Bag.png?v=1790624324",
+   "source": "https://cliftoncoffee.co.uk/products/sundown-half-caff",
+   "spotted": "2026-09-29",
+   "counter": "Point low-caffeine requests to our certified decaf, and to a published trade price per kg rather than a retail bag price."
+  },
+  {
+   "competitorId": "origin",
+   "type": "coffee",
+   "name": "Kii, Kenya (Rungeto Farmers Cooperative, Kirinyaga)",
+   "detail": "Washed SL28, SL34, Batian and Ruiru 11; $5.57/lb FOB, cup score 87.5, relationship since 2021.",
+   "price": "£14.50 / 250g (also 1kg)",
+   "source": "https://www.origincoffee.co.uk/products/kii-kenya",
+   "spotted": "2026-09-29"
+  },
+  {
+   "competitorId": "origin",
+   "type": "coffee",
+   "name": "Umalila (returned to listing)",
+   "detail": "Back on the All Coffee collection after being recorded as leaving on 25 September; restock or relisting unclear.",
+   "price": "from £15.75 / 250g",
+   "source": "https://www.origincoffee.co.uk/collections/coffee",
+   "spotted": "2026-09-29"
+  },
+  {
+   "competitorId": "matthew-algie",
+   "type": "offer",
+   "name": "Fairtrade Fortnight promotions on selected Fairtrade products",
+   "detail": "Homepage panel, 21 September to 4 October. Products and discount levels not published; claimed through account managers or telesales.",
+   "price": "Discount not disclosed",
+   "image": "https://www.matthewalgie.com/media/2v3n2p5q/pi-cover.jpg",
+   "source": "https://www.matthewalgie.com/",
+   "spotted": "2026-09-29",
+   "counter": "Roots Collection — certified Fairtrade, Organic and Rainforest Alliance — at a published price, no account-manager negotiation needed."
   }
  ]
 };

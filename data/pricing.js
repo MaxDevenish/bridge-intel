@@ -803,6 +803,23 @@ window.BCR=window.BCR||{};window.BCR.price={
      "change": "−£0.25 vs £15.75 (Umalila) on 21 Sep, as Umalila leaves the collection listing. No price moved on any continuing line."
     }
    ]
+  },
+  {
+   "date": "2026-09-29",
+   "entries": [
+    {
+     "competitorId": "origin",
+     "item": "Range ceiling (bagged coffee)",
+     "price": "£15.75 / 250g (Umalila)",
+     "change": "+£0.25 vs £15.50 (Mama Mina) on 25 Sep, as Umalila returns to the collection listing. No price moved on any continuing line; new Kii, Kenya enters at £14.50."
+    },
+    {
+     "competitorId": "ucc",
+     "item": "Sanremo Zoe and D8 (UCC Direct)",
+     "price": "No longer listed",
+     "change": "All four Sanremo listings at £2,999.99 (probable placeholder) are gone from the coffee machines collection; Dr Coffee M12 Plus unchanged at £2,999.99."
+    }
+   ]
   }
  ]
 };

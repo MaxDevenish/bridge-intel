@@ -1,6 +1,66 @@
 window.BCR=window.BCR||{};window.BCR.upd={
  "updates": [
   {
+   "date": "2026-09-29",
+   "competitorId": "ucc",
+   "category": "strategy",
+   "headline": "The Sanremo Zoe and D8 listings leave UCC's trade shop four days after appearing",
+   "detail": "The UCC Direct coffee machines collection now shows two products only — the Bunn 2.5L airpot (£56.00, sold out) and the Dr Coffee M12 Plus (£2,999.99) — and the brand filter offers Bunn and Dr Coffee alone. Because sold-out lines still display in this collection, the absence of all four Sanremo machines recorded on 25 September reads as withdrawal from the range rather than a stock change. The individual product pages could not be checked, so they may survive unlisted. UCC and Sanremo are also absent from the Caffè Culture exhibitor list, so no show-linked Sanremo push is visible.",
+   "bridgeResponse": "The threat stands — the February partnership is real — but UCC's retail route for Sanremo is not yet working. Our line to Sanremo buyers is unchanged: we install, service and train on the machine today, with a published £185 callout and service contracts at £500–£2,000 a year.",
+   "source": "https://www.ucc-coffee-direct.co.uk/collections/coffee-machines",
+   "severity": "watch"
+  },
+  {
+   "date": "2026-09-29",
+   "competitorId": "matthew-algie",
+   "category": "event",
+   "headline": "Caffè Culture opens today without Matthew Algie on the exhibitor list",
+   "detail": "Caffè Culture runs 29–30 September at the Business Design Centre, Islington. The published 2026 exhibitor list (116 entries) does not include Matthew Algie, and nor does the sponsors page, which names Square, Brew-It Group, The Institute of Coffee, The Café Experts, CTW-UK, Brades Farm, Brita and Green Rock. That moves Matthew Algie from named sponsor (10 September) to apparently absent altogether. Liquidline, Selecta and UCC are not listed either. Late additions to the list are possible, so treat this as likely rather than certain.",
+   "bridgeResponse": "Nothing to counter on the floor this week. Worth noting for sales: Matthew Algie's recent effort has shifted to print and account-manager-led offers (Nisa, Fairtrade Fortnight) rather than trade shows.",
+   "source": "https://www.caffecultureshow.com/exhibitors",
+   "severity": "watch"
+  },
+  {
+   "date": "2026-09-29",
+   "competitorId": "matthew-algie",
+   "category": "pricing",
+   "headline": "Matthew Algie attaches unnamed Fairtrade discounts to its Fairtrade Fortnight panel",
+   "detail": "The homepage Fairtrade Fortnight block (21 September to 4 October) now says Matthew Algie is offering promotions on selected Fairtrade products, routed through account managers or telesales. No products or discount levels are published. The 24 September record showed no offer; it is possible the line was missed then rather than added since.",
+   "bridgeResponse": "An undisclosed discount through an account manager is the opposite of our model. Lead with the Roots Collection — certified Fairtrade, Organic and Rainforest Alliance — at a published price, before the fortnight ends on 4 October.",
+   "source": "https://www.matthewalgie.com/",
+   "severity": "watch"
+  },
+  {
+   "date": "2026-09-29",
+   "competitorId": "liquidline",
+   "category": "ads",
+   "headline": "Liquidline appears to be buying non-brand 'office bean to cup' search traffic",
+   "detail": "Pagination links on Liquidline's bean-to-cup page carry Google Ads parameters — utm_campaign=Non_Branded_Coffee_Machines_other_terms, utm_term=office_bean_to_cup and a gad_campaignid — indicating a live paid campaign on generic office bean-to-cup searches. This is indirect evidence from leaked tracking tags, not an ad observed in search results. The weekly lease ladder is unchanged (K1 £14.00 to Franke SB1200 £101.50).",
+   "bridgeResponse": "Liquidline is paying to be first for the searches our office machine range should win. Worth checking our own paid and organic position on 'office bean to cup' and leading with published service pricing, which their lease ladder does not show.",
+   "source": "https://www.liquidline.co.uk/commercial-coffee-machines/bean-to-cup/",
+   "severity": "watch"
+  },
+  {
+   "date": "2026-09-29",
+   "competitorId": "clifton",
+   "category": "launch",
+   "headline": "Clifton launches Sundown, a half-caff house blend at £13.00",
+   "detail": "Sundown pairs an EA sugarcane decaf (Finca San Luis and Finca Santa Martha, San Ramón) with a caffeinated lot from Cafetos de Segovia, both Nicaraguan, and is pitched at slow mornings, afternoons and espresso martinis. It sits in House Coffees at £13.00 per 250g, with 1kg also offered. Image timestamps suggest it went up in the last week. At the same time Colombia Los Nogales Low Caf (£18.00) shows sold out on the main listing, so Sundown appears to take over the low-caffeine slot at a lower price.",
+   "bridgeResponse": "Half-caff is now a recognised menu request in the set (Union has one at £8.45 per 200g). A low-caffeine option in our range is worth a quick look for NPD; in the meantime, point decaf-curious accounts to our certified decaf.",
+   "source": "https://cliftoncoffee.co.uk/products/sundown-half-caff",
+   "severity": "watch"
+  },
+  {
+   "date": "2026-09-29",
+   "competitorId": "origin",
+   "category": "launch",
+   "headline": "Origin adds Kii, Kenya at £14.50, and Umalila returns to the listing",
+   "detail": "Kii is a washed Kenyan lot from Rungeto Farmers Cooperative, Kirinyaga (SL28, SL34, Batian, Ruiru 11), published with its transparency data: $5.57/lb FOB, cup score 87.5, relationship since 2021. It is listed at £14.50 per 250g, with 1kg also offered. Umalila, recorded as leaving the listing on 25 September, is back on the All Coffee collection at £15.75, restoring it as the rail's ceiling ahead of Mama Mina (£15.50). Whether this is a restock or a relisting is unclear. The Fellow giveaway winner is still unpublished, now 27 days past the stated 2 September date.",
+   "bridgeResponse": "No change to our position: Origin keeps winning on published sourcing transparency at retail. Our counter remains the full stack and published trade pricing (£10–£20/kg).",
+   "source": "https://www.origincoffee.co.uk/products/kii-kenya",
+   "severity": "info"
+  },
+  {
    "date": "2026-09-25",
    "competitorId": "ucc",
    "category": "launch",
