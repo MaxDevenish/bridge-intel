@@ -1,5 +1,5 @@
 window.BCR=window.BCR||{};window.BCR.comp={
- "lastUpdated": "2026-09-25",
+ "lastUpdated": "2026-09-29",
  "competitors": [
   {
    "id": "matthew-algie",
